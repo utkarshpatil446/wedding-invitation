@@ -1,7 +1,7 @@
 {
   "name": "Wedding Invitation",
   "short_name": "Invite",
-  "description": "Digital wedding invitation for Rutuja and Saurabh.",
+  "description": "Digital wedding invitation for Sahil and Sanjana.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
